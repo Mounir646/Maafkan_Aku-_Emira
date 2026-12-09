@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <title>Maafkan Aku, Emira 💗</title>
+    <meta name="claude:search"
+        content="A cute pink Indonesian apology page with a cat memory-match card game for two players taking turns. Each matched pair unlocks a chat-style message from Mounir to Emira. Falling roses background and a music button.">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="rain"></div>
+    <button id="music">🎵 Musik</button>
+    <main>
+        <h1>Maafkan Aku, Emira 💗</h1>
+        <p class="sub">Dari Mounir, untukmu 🌸</p>
+
+        <svg width="0" height="0" style="position:absolute">
+            <defs>
+                <symbol id="cat" viewBox="0 0 200 170">
+                    <path d="M30 62 L44 8 L88 38Z M170 62 L156 8 L112 38Z" fill="currentColor" />
+                    <path d="M46 54 L50 26 L74 42Z M154 54 L150 26 L126 42Z" fill="#ffd0e2" />
+                    <ellipse cx="100" cy="92" rx="76" ry="66" fill="currentColor" />
+                    <ellipse cx="72" cy="88" rx="10" ry="14" fill="#4a1631" />
+                    <ellipse cx="128" cy="88" rx="10" ry="14" fill="#4a1631" />
+                    <circle cx="75" cy="82" r="4" fill="#fff" />
+                    <circle cx="131" cy="82" r="4" fill="#fff" />
+                    <ellipse cx="48" cy="112" rx="12" ry="8" fill="#ff8fb8" opacity=".8" />
+                    <ellipse cx="152" cy="112" rx="12" ry="8" fill="#ff8fb8" opacity=".8" />
+                    <path d="M93 106 L107 106 L100 115Z" fill="#ff4d8d" />
+                    <path d="M100 115 Q91 126 82 118 M100 115 Q109 126 118 118" stroke="#4a1631" stroke-width="3.5"
+                        fill="none" stroke-linecap="round" />
+                    <path d="M34 104 L6 98 M34 114 L6 120 M166 104 L194 98 M166 114 L194 120" stroke="#4a1631"
+                        stroke-width="3" stroke-linecap="round" />
+                </symbol>
+            </defs>
+        </svg>
+
+        <div class="cats">
+            <svg viewBox="0 0 200 170" style="color:#ffb3d1">
+                <use href="#cat" />
+            </svg><span>💗</span>
+            <svg viewBox="0 0 200 170" style="color:#ff9cc4">
+                <use href="#cat" />
+            </svg>
+        </div>
+        <div class="cats" style="gap:70px;margin-top:4px"><b>Mounir 🐱🎩</b><b>Emira 🐱🎀</b></div>
+
+        <section class="card">
+            <p style="animation-delay:.3s">Untuk Emira tersayang 💗,</p>
+            <p style="animation-delay:1.2s">Aku Mounir. Aku tahu kemarin aku menyakitimu, dan kamu berhak marah. Aku
+                ingin menjelaskan semuanya dari hati, tapi aku tidak mau langsung memaksamu mendengarnya. Jadi aku
+                membuat sesuatu yang kecil untukmu. 🌸</p>
+            <p style="animation-delay:2.4s">Di bawah ini ada kartu-kartu kucing 🎴. Buka dua kartu, lalu cari dua kucing
+                yang kembar.</p>
+            <p style="animation-delay:3.6s">Setiap kali kamu menemukan pasangan yang benar, satu pesan baru dariku akan
+                muncul di sana 💌. Ketuk pesannya, lalu baca pelan-pelan.</p>
+            <p style="animation-delay:4.8s">Ada 6 pasangan, jadi ada 6 pesan. Semua yang ingin kukatakan ada di
+                dalamnya. 💗</p>
+            <p class="sign" style="animation-delay:6s">Mounir 🐱💕</p>
+        </section>
+        <div class="btns"><button id="start">Buka kartunya 🎴</button></div>
+
+        <section id="game">
+            <div class="hud"><span id="pairs">💗 0 / 6</span><span id="moves">Langkah: 0</span></div>
+            <div id="turn"></div>
+            <div class="board">
+                <div id="grid"></div>
+                <button id="toast">💌 Pesan baru! Ketuk di sini</button>
+                <div class="ov" id="ovMsg">
+                    <div class="big">💌 Pesan dari Mounir</div>
+                    <div id="chat"></div><button id="closeMsg" style="display:none">Lanjut main 💗</button>
+                </div>
+                <div class="ov" id="ovWin">
+                    <div class="big">Semua pasangan ketemu! 🏆</div>
+                    <div>Terima kasih sudah bermain sampai akhir. Aku benar-benar minta maaf, Emira. Maukah kamu
+                        memaafkan aku? 🥺💕</div><button id="forgive">Aku maafkan 💗</button>
+                </div>
+            </div>
+            <p class="how">Bergantian ya: giliran Mounir 🐱, lalu Emira 🎀. Buka dua kartu, cari kucing yang kembar!</p>
+        </section>
+        <div id="thanks"
+            style="display:none;font-family:Pacifico,cursive,serif;font-size:1.6rem;color:var(--deep);margin-top:18px">
+            Terima kasih, Emira! Aku sayang kamu 🥹💗🌸</div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
